@@ -8,7 +8,7 @@ Systems, mobile, and virtualization developer based in Tokyo.
 [![Followers](https://img.shields.io/github/followers/tqmane?style=flat-square&label=Followers&color=18181b&labelColor=09090b)](https://github.com/tqmane?tab=followers)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Ckotlin%2Ccpp%2Crust%2Ccs%2Cjava%2Cswift%2Cts%2Cjs%2Cpy%2Cbash%2Cpowershell%2Candroidstudio%2Cgradle%2Cdotnet%2Creact%2Cbun%2Csqlite%2Ccmake%2Cdocker%2Clinux%2Ccloudflare&perline=11&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c%2Ckotlin%2Ccpp%2Crust%2Ccs%2Cjava%2Cswift%2Cts%2Cjs%2Cpy%2Cbash%2Cpowershell%2Candroidstudio%2Cgradle%2Cdotnet%2Creact%2Cbun%2Csqlite%2Ccmake%2Cdocker%2Clinux%2Ccloudflare&perline=11&theme=light">
-  <img src="https://skillicons.dev/icons?i=c%2Ckotlin%2Ccpp%2Crust%2Ccs%2Cjava%2Cswift%2Cts%2Cjs%2Cpy%2Cbash%2Cpowershell%2Candroidstudio%2Cgradle%2Cdotnet%2Creact%2Cbun%2Csqlite%2Ccmake%2Cdocker%2Clinux%2Ccloudflare&perline=11&theme=dark" alt="Tech Stack">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Ckotlin%2Ccpp%2Cjava%2Candroidstudio%2Cgradle%2Ccmake%2Clinux&perline=8&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c%2Ckotlin%2Ccpp%2Cjava%2Candroidstudio%2Cgradle%2Ccmake%2Clinux&perline=8&theme=light">
+  <img src="https://skillicons.dev/icons?i=c%2Ckotlin%2Ccpp%2Cjava%2Candroidstudio%2Cgradle%2Ccmake%2Clinux&perline=8&theme=dark" alt="Tech Stack">
 </picture>
